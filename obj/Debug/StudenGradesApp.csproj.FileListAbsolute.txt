@@ -1,0 +1,10 @@
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.csproj.AssemblyReference.cache
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.Properties.Resources.resources
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.csproj.GenerateResource.cache
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\bin\Debug\StudenGradesApp.exe.config
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\bin\Debug\StudenGradesApp.exe
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\bin\Debug\StudenGradesApp.pdb
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.exe
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.pdb
+C:\Users\Asus\OneDrive\Desktop\project oop\StudenGradesApp\StudenGradesApp\obj\Debug\StudenGradesApp.Form1.resources
